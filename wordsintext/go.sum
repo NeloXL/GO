@@ -1,0 +1,6 @@
+github.com/brianvoe/gofakeit/v7 v7.1.2 h1:vSKaVScNhWVpf1rlyEKSvO8zKZfuDtGqoIHT//iNNb8=
+github.com/brianvoe/gofakeit/v7 v7.1.2/go.mod h1:QXuPeBw164PJCzCUZVmgpgHJ3Llj49jSLVkKPMtxtxA=
+github.com/ivangurin/cbrf-go v0.0.0-20241116102257-7f1214aabf7e h1:IwXpIYzmrXj6BMVVltNBJA2aU5uUvuGAXJVqZZqyW8Q=
+github.com/ivangurin/cbrf-go v0.0.0-20241116102257-7f1214aabf7e/go.mod h1:aGY+6KhLuHi1jD+C0m/gZn/03mFXbNi5L6swFgisGj4=
+golang.org/x/text v0.20.0 h1:gK/Kv2otX8gz+wn7Rmb3vT96ZwuoxnQlY+HlJVj7Qug=
+golang.org/x/text v0.20.0/go.mod h1:D4IsuqiFMhST5bX19pQ9ikHC2GsaKyk/oF+pn3ducp4=
